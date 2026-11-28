@@ -352,6 +352,8 @@ Part of AI Fluency Framework Foundations (Anthropic): 1. https://academy.claude.
                                                       12. https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence -> A Closer Look at Diligence
                                                       13. https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion -> AI Fluency Framework Foundation
                                                       Badge -> https://academy.claude.com/badges/ba5f00e1-cccf-434c-863c-920bbd3015f1
+Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions -> Claude Code in Action Steering Long Sessions
+                                           2. 
                     
                     
      
