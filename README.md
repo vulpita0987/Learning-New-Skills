@@ -354,7 +354,8 @@ Part of AI Fluency Framework Foundations (Anthropic): 1. https://academy.claude.
                                                       Badge -> https://academy.claude.com/badges/ba5f00e1-cccf-434c-863c-920bbd3015f1
 Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions -> Claude Code in Action Steering Long Sessions
                                            2. https://academy.claude.com/courses/claude-code-in-action/a-claude-md-that-follows -> A Claude MD that Follows
-                                           3. 
+                                           3. https://academy.claude.com/courses/claude-code-in-action/verification-skills -> Verification Skills
+                                           4. 
                     
                     
      
