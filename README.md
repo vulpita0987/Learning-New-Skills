@@ -355,7 +355,8 @@ Part of AI Fluency Framework Foundations (Anthropic): 1. https://academy.claude.
 Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions -> Claude Code in Action Steering Long Sessions
                                            2. https://academy.claude.com/courses/claude-code-in-action/a-claude-md-that-follows -> A Claude MD that Follows
                                            3. https://academy.claude.com/courses/claude-code-in-action/verification-skills -> Verification Skills
-                                           4. 
+                                           4. https://academy.claude.com/courses/claude-code-in-action/permission-modes -> Permission Modes
+                                           5. 
                     
                     
      
