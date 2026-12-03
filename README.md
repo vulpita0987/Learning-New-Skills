@@ -357,7 +357,8 @@ Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses
                                            3. https://academy.claude.com/courses/claude-code-in-action/verification-skills -> Verification Skills
                                            4. https://academy.claude.com/courses/claude-code-in-action/permission-modes -> Permission Modes
                                            5. https://academy.claude.com/courses/claude-code-in-action/hooks -> Hooks
-                                           6. 
+                                           6. https://academy.claude.com/courses/claude-code-in-action/routines-and-headless -> Routines and Headless
+                                           7. 
                     
                     
      
