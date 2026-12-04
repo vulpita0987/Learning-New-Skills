@@ -358,7 +358,8 @@ Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses
                                            4. https://academy.claude.com/courses/claude-code-in-action/permission-modes -> Permission Modes
                                            5. https://academy.claude.com/courses/claude-code-in-action/hooks -> Hooks
                                            6. https://academy.claude.com/courses/claude-code-in-action/routines-and-headless -> Routines and Headless
-                                           7. 
+                                           7. https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review -> GitHub Actions and Code Review
+                                           8. 
                     
                     
      
