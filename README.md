@@ -362,7 +362,8 @@ Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses
                                            8. https://academy.claude.com/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs -> Trust it Verifying Unsupervised Runs
                                            9. https://academy.claude.com/courses/claude-code-in-action/plugins -> Plugins
                                            Badge -> https://academy.claude.com/badges/8991012f-a54b-4c65-bb87-a92ad2a9bf36
-                    
+Part of Introduction to Subagents (Anthropic): 1. https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents -> What are Subagents?
+                                               2. 
                     
      
 
