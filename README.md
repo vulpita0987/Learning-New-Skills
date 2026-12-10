@@ -364,7 +364,8 @@ Part of Claude Code in Action (Anthropic): 1. https://academy.claude.com/courses
                                            Badge -> https://academy.claude.com/badges/8991012f-a54b-4c65-bb87-a92ad2a9bf36
 Part of Introduction to Subagents (Anthropic): 1. https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents -> What are Subagents?
                                                2. https://academy.claude.com/courses/introduction-to-subagents/creating-a-subagent -> Creating a Subagent
-                                               3. 
+                                               3. https://academy.claude.com/courses/introduction-to-subagents/designing-effective-subagents -> Designing Effective Subagents
+                                               4. 
                     
      
 
