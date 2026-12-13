@@ -367,7 +367,8 @@ Part of Introduction to Subagents (Anthropic): 1. https://academy.claude.com/cou
                                                3. https://academy.claude.com/courses/introduction-to-subagents/designing-effective-subagents -> Designing Effective Subagents
                                                4. https://academy.claude.com/courses/introduction-to-subagents/using-subagents-effectively -> Using Subagents Effectively
 Building with the Claude API: 1. https://academy.claude.com/courses/building-with-the-claude-api/accessing-the-api -> Accessing the API
-                              2. 
+                              2. https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key -> Getting an API Key
+                              3. 
                     
      
 
