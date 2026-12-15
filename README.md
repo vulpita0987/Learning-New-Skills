@@ -369,7 +369,8 @@ Part of Introduction to Subagents (Anthropic): 1. https://academy.claude.com/cou
 Building with the Claude API: 1. https://academy.claude.com/courses/building-with-the-claude-api/accessing-the-api -> Accessing the API
                               2. https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key -> Getting an API Key
                               3. https://academy.claude.com/courses/building-with-the-claude-api/making-a-request -> Making a Request
-                              4. 
+                              4. https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations -> Multi Turn Conversation
+                              5. 
                     
      
 
