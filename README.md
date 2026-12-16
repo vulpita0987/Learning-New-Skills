@@ -370,7 +370,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               2. https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key -> Getting an API Key
                               3. https://academy.claude.com/courses/building-with-the-claude-api/making-a-request -> Making a Request
                               4. https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations -> Multi Turn Conversation
-                              5. 
+                              5. https://academy.claude.com/courses/building-with-the-claude-api/system-prompts -> System Prompts
+                              6. 
                     
      
 
