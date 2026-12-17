@@ -371,7 +371,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               3. https://academy.claude.com/courses/building-with-the-claude-api/making-a-request -> Making a Request
                               4. https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations -> Multi Turn Conversation
                               5. https://academy.claude.com/courses/building-with-the-claude-api/system-prompts -> System Prompts
-                              6. 
+                              6. https://academy.claude.com/courses/building-with-the-claude-api/temperature -> Temperature
+                              7. 
                     
      
 
