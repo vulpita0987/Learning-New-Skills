@@ -374,6 +374,7 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               6. https://academy.claude.com/courses/building-with-the-claude-api/temperature -> Temperature
                               7. https://academy.claude.com/courses/building-with-the-claude-api/response-streaming -> Response Streaming
                               8. https://academy.claude.com/courses/building-with-the-claude-api/structured-data -> Structured Data
+                              Quiz: https://academy.claude.com/courses/building-with-the-claude-api/quiz-on-accessing-claude-with-the-api -> Quiz on Accessing Claude with the API
                               9. 
                     
      
