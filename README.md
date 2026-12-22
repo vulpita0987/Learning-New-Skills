@@ -376,7 +376,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               8. https://academy.claude.com/courses/building-with-the-claude-api/structured-data -> Structured Data
                               Quiz: https://academy.claude.com/courses/building-with-the-claude-api/quiz-on-accessing-claude-with-the-api -> Quiz on Accessing Claude with the API
                               9. https://academy.claude.com/courses/building-with-the-claude-api/prompt-evaluation -> Prompt Evaluation
-                              10. 
+                              10. https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow -> A Typical Eval Workflow
+                              11.
                     
      
 
