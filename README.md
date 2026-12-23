@@ -378,7 +378,7 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               9. https://academy.claude.com/courses/building-with-the-claude-api/prompt-evaluation -> Prompt Evaluation
                               10. https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow -> A Typical Eval Workflow
                               11. https://academy.claude.com/courses/building-with-the-claude-api/generating-test-datasets -> Generating Test Datasets
-                              12. 
+                              Badge -> https://academy.claude.com/badges/6b319563-25b1-4888-96d9-700411e1ee37
                     
      
 
