@@ -381,7 +381,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               Badge -> https://academy.claude.com/badges/6b319563-25b1-4888-96d9-700411e1ee37
                               12. https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval -> Running the Eval
                               13. https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading -> Model Based Grading
-                              14. 
+                              14. https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading -> Code Based Grading
+                              15.
                     
      
 
