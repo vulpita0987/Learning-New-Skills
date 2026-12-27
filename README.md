@@ -382,7 +382,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               12. https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval -> Running the Eval
                               13. https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading -> Model Based Grading
                               14. https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading -> Code Based Grading
-                              15.
+                              15. https://academy.claude.com/courses/building-with-the-claude-api/prompt-engineering -> Prompt Engineering
+                              16. 
                     
      
 
