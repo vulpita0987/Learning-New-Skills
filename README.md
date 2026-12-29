@@ -384,7 +384,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               14. https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading -> Code Based Grading
                               15. https://academy.claude.com/courses/building-with-the-claude-api/prompt-engineering -> Prompt Engineering
                               16. https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct -> Being Clear and Direct
-                              17. 
+                              17. https://academy.claude.com/courses/building-with-the-claude-api/being-specific -> Being Specific
+                              18. 
                     
      
 
