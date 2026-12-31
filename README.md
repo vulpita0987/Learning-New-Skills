@@ -386,7 +386,8 @@ Building with the Claude API: 1. https://academy.claude.com/courses/building-wit
                               16. https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct -> Being Clear and Direct
                               17. https://academy.claude.com/courses/building-with-the-claude-api/being-specific -> Being Specific
                               18. https://academy.claude.com/courses/building-with-the-claude-api/structure-with-xml-tags -> Structure with XML Tags
-                              19. 
+                              19. https://academy.claude.com/courses/building-with-the-claude-api/providing-examples -> Providing Examples
+                              20. 
                     
      
 
